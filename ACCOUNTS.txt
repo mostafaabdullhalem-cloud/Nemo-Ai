@@ -1,0 +1,11 @@
+Nemo AI - built-in accounts (first run)
+Time: 2026-11-28T22:42:24+00:00
+
+admin  (full control, approves changes)
+  password: sTx-giwCePb3SDMg
+
+user  (plans work and runs approved tasks, cannot approve)
+  password: YCfRLf1NzPTIHULT
+
+To change them: set NEMO_ADMIN_PASSWORD / NEMO_USER_PASSWORD in .env, then run tools/reset_passwords.py
+Delete this file once you have noted the passwords.
