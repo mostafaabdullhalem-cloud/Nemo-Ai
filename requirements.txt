@@ -1,0 +1,6 @@
+Flask>=3.0,<4
+PyJWT>=2.7,<3
+cryptography>=42
+# SSH management of real switches (Cisco IOS / IOS XE, 3Com / H3C Comware, D-Link DGS-3000 / DES-3200)
+netmiko>=4.3,<5
+psutil>=5.9

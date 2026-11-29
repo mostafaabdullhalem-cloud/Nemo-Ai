@@ -1,0 +1,3 @@
+# Optional: browser tests (tests/test_ui.py) and local-AI RAM measurement
+playwright>=1.40
+psutil>=5.9

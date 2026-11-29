@@ -1,0 +1,13 @@
+data/
+.venv/
+.env
+__pycache__/
+*.pyc
+backups/
+
+# secrets, data and build output: never publish these
+logs/
+*.db
+*.sqlite
+_site/
+dist/
